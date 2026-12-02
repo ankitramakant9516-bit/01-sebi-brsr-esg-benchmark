@@ -1,0 +1,13 @@
+company_name,ticker,sector,fiscal_year,revenue_inr_cr,scope1_tco2e,scope2_tco2e,total_ghg_tco2e,emissions_intensity_tco2e_per_cr,sector_avg_intensity,vs_sector_avg_pct,energy_intensity_gj_per_cr,water_intensity_kl_per_cr,waste_recycled_pct,yoy_ghg_reduction_pct,yoy_intensity_reduction_pct,sector_carbon_rank,carbon_percentile_score,composite_esg_score,overall_esg_rank
+Pune Mobility Motors Ltd,PUNEMOTO,Auto,FY2024-25,77800.0,196500.0,618000.0,814500.0,10.47,12.72,17.69,97.94,81.11,94.5,15.16,22.03,1,81.8,85.0,3
+Chennai Auto Dynamics Ltd,CHNAUTO,Auto,FY2024-25,42100.0,154200.0,476000.0,630200.0,14.97,12.72,-17.69,119.71,98.57,90.0,10.36,16.1,2,72.7,71.6,5
+Saurashtra Green Cement Ltd,SAURASCEM,Cement,FY2024-25,28950.0,13980000.0,890000.0,14870000.0,513.64,576.96,10.97,2801.38,305.7,97.5,5.83,12.82,1,18.2,40.8,9
+Vindhya Portland Cement Ltd,VINDHYACEM,Cement,FY2024-25,47900.0,28950000.0,1720000.0,30670000.0,640.29,576.96,-10.98,3210.86,364.3,96.0,2.26,9.0,2,9.1,33.6,11
+Konkan Specialty Chemicals Ltd,KONKANCHEM,Chemicals,FY2024-25,17250.0,1345000.0,535000.0,1880000.0,108.99,130.88,16.73,1052.17,488.12,91.0,11.32,18.77,1,63.6,73.2,4
+Gujarat Fluorochem Industries Ltd,GUJFLUORO,Chemicals,FY2024-25,25400.0,2760000.0,1120000.0,3880000.0,152.76,130.88,-16.72,1314.96,594.49,86.0,9.13,15.57,2,54.5,59.7,6
+Bengaluru Digital Systems Ltd,BLRDIGIT,IT,FY2024-25,94600.0,15900.0,168500.0,184400.0,1.95,2.56,23.83,25.48,31.29,95.5,20.65,25.85,1,100.0,98.9,1
+Hyderabad Cloud Platforms Ltd,HYDCLOUD,IT,FY2024-25,46900.0,12850.0,136400.0,149250.0,3.18,2.56,-24.22,34.01,39.34,91.0,15.3,22.7,2,90.9,90.9,2
+Western Hybrid Utilities Ltd,WESTUTIL,Power,FY2024-25,38200.0,17920000.0,330000.0,18250000.0,477.75,653.46,26.89,6269.63,1253.93,94.0,9.92,18.65,1,36.4,59.0,7
+Indraprastha Thermal & Grid Power Corp,INDPOWER,Power,FY2024-25,64800.0,53150000.0,580000.0,53730000.0,829.17,653.46,-26.89,8895.06,2095.68,88.0,3.05,8.44,2,0.0,24.7,12
+Deccan Specialty Alloys Ltd,DECCANALL,Steel,FY2024-25,49850.0,14760000.0,3210000.0,17970000.0,360.48,421.93,14.56,4042.13,560.68,96.0,6.7,13.53,1,45.5,55.4,8
+Bharat Integrated Steel Ltd,BHARATSTL,Steel,FY2024-25,82150.0,35920000.0,3790000.0,39710000.0,483.38,421.93,-14.56,4937.31,680.46,93.0,3.08,7.5,2,27.3,35.5,10

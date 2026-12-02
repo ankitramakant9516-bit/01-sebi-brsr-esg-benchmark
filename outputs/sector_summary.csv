@@ -1,0 +1,7 @@
+sector,companies,total_revenue_cr,total_ghg_mtco2e,avg_emissions_intensity,avg_yoy_intensity_reduction_pct,avg_waste_recycled_pct,avg_composite_score
+Power,2,103000.0,71.98,653.46,13.54,91.0,41.85
+Cement,2,76850.0,45.54,576.96,10.91,96.75,37.2
+Steel,2,132000.0,57.68,421.93,10.52,94.5,45.45
+Chemicals,2,42650.0,5.76,130.88,17.17,88.5,66.45
+Auto,2,119900.0,1.445,12.72,19.07,92.25,78.3
+IT,2,141500.0,0.334,2.56,24.28,93.25,94.9
