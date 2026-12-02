@@ -70,13 +70,13 @@ def main() -> None:
         ]
         st.dataframe(
             filtered.sort_values("overall_esg_rank")[display_cols],
-            use_container_width=True,
+            width="stretch",
             hide_index=True,
         )
         st.subheader("Sector Rollup")
         st.dataframe(
             sector_df[sector_df["sector"].isin(selected_sectors)],
-            use_container_width=True,
+            width="stretch",
             hide_index=True,
         )
 
@@ -97,7 +97,7 @@ def main() -> None:
                 },
                 title="Carbon Intensity Across Peer Universe",
             )
-            st.plotly_chart(fig_bar, use_container_width=True)
+            st.plotly_chart(fig_bar, width="stretch")
 
         with col_right:
             fig_scatter = px.scatter(
@@ -115,7 +115,7 @@ def main() -> None:
                 title="Decarbonization Momentum vs. Waste Circularity",
             )
             fig_scatter.update_traces(textposition="top center")
-            st.plotly_chart(fig_scatter, use_container_width=True)
+            st.plotly_chart(fig_scatter, width="stretch")
 
     with tab_upload:
         st.subheader("Live BRSR Core PDF Extractor")
@@ -126,7 +126,7 @@ def main() -> None:
         else:
             extracted_rows = parse_brsr_pdf_bytes(uploaded_pdf.read(), uploaded_pdf.name)
             extracted_df = pd.DataFrame(extracted_rows)
-            st.dataframe(extracted_df, use_container_width=True, hide_index=True)
+            st.dataframe(extracted_df, width="stretch", hide_index=True)
 
             latest = extracted_df[extracted_df["fiscal_year"] == "FY2024-25"].iloc[0]
             if pd.notna(latest["revenue_inr_cr"]) and pd.notna(latest["scope1_tco2e"]) and pd.notna(latest["scope2_tco2e"]):
